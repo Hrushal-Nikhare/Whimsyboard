@@ -1,0 +1,5 @@
+ENCODER_ENABLE = yes
+OLED_ENABLE = yes
+BOARD = GENERIC_RP_RP2040
+# Bootloader selection
+BOOTLOADER = rp2040
