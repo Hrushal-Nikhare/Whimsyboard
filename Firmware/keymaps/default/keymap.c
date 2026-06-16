@@ -1,3 +1,4 @@
+// Copyright 2026 Your Name <hrushalnikhare@email.com>
 #include QMK_KEYBOARD_H
 
 enum layer_names {
@@ -10,15 +11,15 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
 KC_MEDIA_PLAY_PAUSE,                KC_MEDIA_PREV_TRACK,                KC_MEDIA_NEXT_TRACK,
 KC_COPY,                            KC_PASTE,                           KC_PAGE_UP,
 QK_DYNAMIC_MACRO_PLAY_1,            QK_DYNAMIC_MACRO_PLAY_2,            KC_PAGE_DOWN,
-QK_DYNAMIC_MACRO_RECORD_START_1,    QK_DYNAMIC_MACRO_RECORD_START_2,    MO(_FL),
+QK_DYNAMIC_MACRO_RECORD_START_1,    QK_DYNAMIC_MACRO_RECORD_START_2,    MO(_FL)
 ),
 [_FL] = LAYOUT_4x3(
 _______,    _______,   _______,
 _______,    _______,   _______,
 _______,    _______,   _______,
-_______,    _______,   MO(_FL),
+_______,    _______,   MO(_FL)
 ),
-}
+};
 
 static void render_logo(void) {
     static const char PROGMEM qmk_logo[] = {
