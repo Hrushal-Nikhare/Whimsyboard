@@ -23,6 +23,7 @@
 ## CAD CASE
 
 ![CAD Case](images/CAD.png)
+![CAD Case ISOMETRIC](images/CAD%20ISOMETRIC.png)
 
 ## BILL OF MATERIALS
 
